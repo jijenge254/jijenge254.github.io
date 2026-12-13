@@ -1,0 +1,6 @@
+{
+  "name": "Jijenge",
+  "description": "Every build begins with a connection. A Kenyan construction marketplace and project connection platform by Ma Creatives Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
